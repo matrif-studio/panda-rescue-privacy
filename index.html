@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panda Rescue Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, plain legal notice from a small game studio: short sentences, nothing hidden.
+   IDEA: the printed leaflet folded into a game box, with the game's warm red-panda colours on its cover band.
+   PICTURE: a small drawn red-panda head on the cover band, then a one-table summary of every piece of data.
+   COLOUR and TYPE: warm paper white, ink brown-black, red-panda rust as the single accent; Nunito for the title, Source Serif for text.
+   LAYOUT: one 720px reading column; summary table first, then numbered-free sections with headings that state their point. */
+:root{color-scheme:light dark;--bg:light-dark(#fffdf9,#17120f);--ink:light-dark(#2a1d16,#f3e9df);--muted:light-dark(#6d5a4d,#b9a796);--line:light-dark(#eadcce,#3a2d25);--rust:light-dark(#b8461b,#ef8a5c);--band:light-dark(#c7542a,#7a3216);--cream:light-dark(#fbeee0,#241b16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+.cover{background:var(--band);color:#fff7ef;padding:clamp(28px,5vw,56px) max(5vw,16px) clamp(24px,4vw,40px)}
+.cover .in{max-width:720px;margin:0 auto;display:flex;gap:20px;align-items:center}
+.cover svg{flex:none;width:clamp(64px,12vw,92px);height:auto}
+h1{font:800 clamp(30px,5vw,44px)/1.05 Nunito,system-ui,sans-serif;margin:0 0 8px;text-wrap:balance}
+.cover p{margin:0;font-size:16px;opacity:.92}
+main{max-width:720px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px) 64px}
+h2{font:700 22px/1.25 Nunito,system-ui,sans-serif;margin:40px 0 8px;color:var(--ink)}
+p,li{max-width:68ch}
+ul{padding-inline-start:1.2em}li{margin:4px 0}
+a{color:var(--rust)}
+.lead{font-size:18px}
+table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:15px}
+th,td{text-align:start;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font:700 14px/1.3 Nunito,system-ui,sans-serif;color:var(--muted)}
+td:first-child{font-weight:600;white-space:nowrap}
+.note{background:var(--cream);border-radius:10px;padding:14px 16px;margin:16px 0}
+.pending{color:var(--rust);font-weight:600}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:48px;padding-top:16px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted);font-weight:400}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="cover"><div class="in">
+  <svg viewBox="0 0 100 90" aria-hidden="true">
+    <path d="M14 22 Q10 4 30 12 Z M86 22 Q90 4 70 12 Z" fill="#7a2e12"/>
+    <ellipse cx="50" cy="50" rx="40" ry="34" fill="#e8743f"/>
+    <ellipse cx="50" cy="60" rx="24" ry="20" fill="#fff4e6"/>
+    <path d="M22 44 Q30 36 38 46 Q30 56 22 44Z M78 44 Q70 36 62 46 Q70 56 78 44Z" fill="#fff4e6"/>
+    <circle cx="35" cy="48" r="4.5" fill="#2a1d16"/><circle cx="65" cy="48" r="4.5" fill="#2a1d16"/>
+    <circle cx="36.5" cy="46.5" r="1.4" fill="#fff"/><circle cx="66.5" cy="46.5" r="1.4" fill="#fff"/>
+    <ellipse cx="50" cy="58" rx="5" ry="3.5" fill="#2a1d16"/>
+    <path d="M44 65 Q50 70 56 65" stroke="#2a1d16" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  </svg>
+  <div><h1>Panda Rescue Privacy Policy</h1><p>Effective 4 December 2026 · applies to the Panda Rescue app on Android and iOS</p></div>
+</div></header>
+<main>
+<p class="lead">Panda Rescue is a free logic-puzzle game supported by ads. You never create an account and we never ask for your name, email, phone number, contacts, photos or location. This page lists everything the game does collect, why, and how to delete it.</p>
+
+<h2>What is collected, at a glance</h2>
+<table class="stack">
+<thead><tr><th>Data</th><th>Why</th><th>Where it goes</th><th>How long</th></tr></thead>
+<tbody>
+<tr><td>Anonymous player ID</td><td>To recognise your device for results, streaks and leaderboards</td><td>Our game server (Supabase, Frankfurt, EU)</td><td>Until you delete your data</td></tr>
+<tr><td>Generated player name</td><td>Shown on leaderboards instead of a real name (an animal, an adjective and a number)</td><td>Our game server</td><td>Until you delete your data</td></tr>
+<tr><td>Game results</td><td>Level, win or loss, time, aids used and score: for comparisons, the daily puzzle, streaks and leaderboards</td><td>Our game server</td><td>Until you delete your data</td></tr>
+<tr><td>Move log of a result</td><td>To check a result is genuine; kept only for results flagged as implausible</td><td>Our game server</td><td>Until you delete your data</td></tr>
+<tr><td>Playtest data</td><td>Moves, timings, hints and app version, to improve level difficulty during the test phase; only after you accept the playtest notice</td><td>Our game server, under a random device code not linked to your player ID</td><td>Deleted when the playtest ends</td></tr>
+<tr><td>Advertising data</td><td>To show ads that pay for the game (see below)</td><td>Google AdMob</td><td>Under Google's policies</td></tr>
+<tr><td>Progress and settings</td><td>Your levels, aids, language and preferences</td><td>Only on your device</td><td>Until you uninstall the app</td></tr>
+</tbody>
+</table>
+
+<h2>Ads are served by Google AdMob</h2>
+<p>The game shows a full-screen ad after a lost level and, when you choose, a rewarded ad in exchange for an aid. These ads come from Google AdMob, which may collect your device's advertising ID, IP address, device and app information and interactions with ads, to deliver, measure and, where allowed, personalise ads.</p>
+<p>In the European Economic Area, the United Kingdom, Switzerland and US states with privacy laws, the app asks for your choice through Google's consent form before personalised ads are shown. You may refuse; you will then see non-personalised ads. You can also reset your advertising ID or opt out of ad personalisation in your device settings. Read how Google uses data at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+
+<h2>We do not sell or share your game data</h2>
+<p>Your player ID, results and playtest data are used only to run and improve Panda Rescue. They are stored with our hosting provider Supabase, which processes them on our behalf, and are never sold or used to advertise to you. Leaderboards show only the generated player name, score and time.</p>
+
+<h2>Delete your data at any time</h2>
+<p>In the app, open <b>Settings</b> and tap <b>Delete my data</b>. This permanently deletes your player ID, generated name and every result on our server. Progress kept only on your device is removed when you uninstall the app. Playtest data cannot be traced to you; it is deleted when the playtest ends. You can also ask us by email to delete data or to tell you what we hold.</p>
+
+<h2>Security</h2>
+<p>All traffic between the app and our server is encrypted (HTTPS). Players cannot read other players' records; results reach the server only through a function that checks them.</p>
+
+<h2>Children</h2>
+<p>Panda Rescue is not directed at children under 13, and we do not knowingly collect data from them. If you believe a child has used the game, the data can be deleted as described above, or by contacting us.</p>
+
+<h2>Your rights</h2>
+<p>Depending on where you live (for example under the GDPR in Europe or privacy laws in US states), you may have the right to access, correct, delete or export your data, to object to processing, and to complain to your local data protection authority. Because we hold no name or email, we may ask you for your generated player name, shown in Settings, to find your records.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+
+<h2>Contact</h2>
+<div class="note"><p>Questions or requests about your data: email the Panda Rescue developer at <b>matrif.studio@gmail.com</b>.</p></div>
+
+<footer>Panda Rescue · Privacy Policy · effective 4 December 2026</footer>
+</main>
+</body>
+</html>
