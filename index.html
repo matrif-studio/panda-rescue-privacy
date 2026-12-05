@@ -35,7 +35,7 @@ td:first-child{font-weight:600;white-space:nowrap}
 .pending{color:var(--rust);font-weight:600}
 footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:48px;padding-top:16px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted);font-weight:400}.stack td:empty{display:none}}
-</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</style>
 </head>
 <body>
 <header class="cover"><div class="in">
@@ -49,22 +49,22 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
     <ellipse cx="50" cy="58" rx="5" ry="3.5" fill="#2a1d16"/>
     <path d="M44 65 Q50 70 56 65" stroke="#2a1d16" stroke-width="2.2" fill="none" stroke-linecap="round"/>
   </svg>
-  <div><h1>Panda Rescue Privacy Policy</h1><p>Effective 4 December 2026 · applies to the Panda Rescue app on Android and iOS</p></div>
+  <div><h1>Panda Rescue Privacy Policy</h1><p>Effective 5 December 2026 · applies to the Panda Rescue app on Android and iOS</p></div>
 </div></header>
 <main>
-<p class="lead">Panda Rescue is a free logic-puzzle game supported by ads. You never create an account and we never ask for your name, email, phone number, contacts, photos or location. This page lists everything the game does collect, why, and how to delete it.</p>
+<p class="lead">Panda Rescue is a free logic-puzzle game supported by ads. A player identity is created automatically; we do not ask for your real name, email, phone number, contacts, photos or location. Optional recovery lets you keep this identity across devices. This page lists everything the game does collect, why, and how to delete it.</p>
 
 <h2>What is collected, at a glance</h2>
 <table class="stack">
 <thead><tr><th>Data</th><th>Why</th><th>Where it goes</th><th>How long</th></tr></thead>
 <tbody>
-<tr><td>Anonymous player ID</td><td>To recognise your device for results, streaks and leaderboards</td><td>Our game server (Supabase, Frankfurt, EU)</td><td>Until you delete your data</td></tr>
-<tr><td>Generated player name</td><td>Shown on leaderboards instead of a real name (an animal, an adjective and a number)</td><td>Our game server</td><td>Until you delete your data</td></tr>
-<tr><td>Game results</td><td>Level, win or loss, time, aids used and score: for comparisons, the daily puzzle, streaks and leaderboards</td><td>Our game server</td><td>Until you delete your data</td></tr>
-<tr><td>Move log of a result</td><td>To check a result is genuine; kept only for results flagged as implausible</td><td>Our game server</td><td>Until you delete your data</td></tr>
-<tr><td>Playtest data</td><td>Moves, timings, hints and app version, to improve level difficulty during the test phase; only after you accept the playtest notice</td><td>Our game server, under a random device code not linked to your player ID</td><td>Deleted when the playtest ends</td></tr>
-<tr><td>Advertising data</td><td>To show ads that pay for the game (see below)</td><td>Google AdMob</td><td>Under Google's policies</td></tr>
-<tr><td>Progress and settings</td><td>Your levels, aids, language and preferences</td><td>Only on your device</td><td>Until you uninstall the app</td></tr>
+<tr><td data-l="Data">Anonymous player ID</td><td data-l="Why">To recognise your device for results, streaks and leaderboards</td><td data-l="Where it goes">Our game server (Supabase, Frankfurt, EU)</td><td data-l="How long">Until you delete your data</td></tr>
+<tr><td data-l="Data">Generated player name</td><td data-l="Why">Shown on leaderboards instead of a real name (an animal, an adjective and a number)</td><td data-l="Where it goes">Our game server</td><td data-l="How long">Until you delete your data</td></tr>
+<tr><td data-l="Data">Game results</td><td data-l="Why">Level, win or loss, time, aids used and score: for comparisons, the daily puzzle, streaks and leaderboards</td><td data-l="Where it goes">Our game server</td><td data-l="How long">Until you delete your data</td></tr>
+<tr><td data-l="Data">Move log of a result</td><td data-l="Why">To check a result is genuine; kept only for results flagged as implausible</td><td data-l="Where it goes">Our game server</td><td data-l="How long">Until you delete your data</td></tr>
+<tr><td data-l="Data">Playtest data</td><td data-l="Why">Moves, timings, hints and app version, to improve level difficulty during the test phase; only after you accept the playtest notice</td><td data-l="Where it goes">Our game server, under a random device code not linked to your player ID</td><td data-l="How long">Deleted when the playtest ends</td></tr>
+<tr><td data-l="Data">Advertising data</td><td data-l="Why">To show ads that pay for the game (see below)</td><td data-l="Where it goes">Google AdMob</td><td data-l="How long">Under Google's policies</td></tr>
+<tr><td data-l="Data">Progress and settings</td><td data-l="Why">Your levels, aids, language and preferences</td><td data-l="Where it goes">On your device; also our game server when backed up</td><td data-l="How long">Until you delete server data; device data until removal</td></tr><tr><td data-l="Data">Profile and cosmetic awards</td><td data-l="Why">Selected generated nickname, status emoji, avatar, frame, skin and competition award history</td><td data-l="Where it goes">Our game server; selected profile appearance is public on leaderboards</td><td data-l="How long">Until you delete server data</td></tr><tr><td data-l="Data">Recovery credential</td><td data-l="Why">Restore the same player on another device</td><td data-l="Where it goes">A SHA-256 hash of a random recovery code on our server; the code itself is shown only to you. An internal generated login address is used by our authentication provider; it is not your email and no message is sent.</td><td data-l="How long">Until you replace the code or delete server data</td></tr>
 </tbody>
 </table>
 
@@ -73,12 +73,12 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <p>In the European Economic Area, the United Kingdom, Switzerland and US states with privacy laws, the app asks for your choice through Google's consent form before personalised ads are shown. You may refuse; you will then see non-personalised ads. You can also reset your advertising ID or opt out of ad personalisation in your device settings. Read how Google uses data at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 
 <h2>We do not sell or share your game data</h2>
-<p>Your player ID, results and playtest data are used only to run and improve Panda Rescue. They are stored with our hosting provider Supabase, which processes them on our behalf, and are never sold or used to advertise to you. Leaderboards show only the generated player name, score and time.</p>
+<p>Your player ID, results and playtest data are used only to run and improve Panda Rescue. They are stored with our hosting provider Supabase, which processes them on our behalf, and are never sold or used to advertise to you. Leaderboards show the selected generated player name, score, time, avatar, frame and status emoji.</p>
 
 <h2>Delete your data at any time</h2>
-<p>In the app, open <b>Settings</b> and tap <b>Delete my data</b>. This permanently deletes your player ID, generated name and every result on our server. Progress kept only on your device is removed when you uninstall the app. Playtest data cannot be traced to you; it is deleted when the playtest ends. You can also ask us by email to delete data or to tell you what we hold.</p>
+<p>In the app, open <b>Settings</b> and tap <b>Delete my data</b>. This permanently deletes your player ID, generated nickname, results, profile, cosmetic ownership, award history, progress backup and recovery credential on our server. Progress kept only on your device is removed when you uninstall the app. Playtest data cannot be traced to you; it is deleted when the playtest ends. You can also ask us by email to delete data or to tell you what we hold.</p>
 
-<h2>Security</h2>
+<h2>Recovery and security</h2><p>Keep your recovery code private: anyone holding it can access your player. A replacement code invalidates the previous code. Recovery codes are never included in game sharing or playtest telemetry. Recovery requests use a short-lived, salted hash of the network address for rate limiting; these counters expire and are cleaned up after the rate-limit window.</p>
 <p>All traffic between the app and our server is encrypted (HTTPS). Players cannot read other players' records; results reach the server only through a function that checks them.</p>
 
 <h2>Children</h2>
@@ -93,7 +93,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin
 <h2>Contact</h2>
 <div class="note"><p>Questions or requests about your data: email the Panda Rescue developer at <b>matrif.studio@gmail.com</b>.</p></div>
 
-<footer>Panda Rescue · Privacy Policy · effective 4 December 2026</footer>
+<footer>Panda Rescue · Privacy Policy · effective 5 December 2026 · <a href="terms.html">Terms of use</a></footer>
 </main>
 </body>
 </html>
